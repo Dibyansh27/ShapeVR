@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: e43dfb3b5f9c575ab2c196382d84d93f
+AudioImporter:
+  externalObjects: {}
+  serializedVersion: 8
+  forceToMono: 1
+  normalize: 0
+  loadInBackground: 0
+  ambisonic: 0
+  3D: 0
